@@ -63,7 +63,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## Open-Source GitHub Projects 🔓
 
-| Stars | Project | Description | Language |
+| GitHub_Stars | Project | Description | Language |
 |-------|---------|-------------|----------|
 | [![corazawaf/coraza](https://img.shields.io/github/stars/corazawaf/coraza?style=social&color=white)](https://github.com/corazawaf/coraza/stargazers) | **[Coraza WAF (`corazawaf/coraza`)](https://github.com/corazawaf/coraza)** | Enterprise-grade, OWASP CRS-compatible open-source WAF in Go providing in-process middleware and proxy virtual patching for runtime code flaws. | Go |
 | [![kubescape/kubescape](https://img.shields.io/github/stars/kubescape/kubescape?style=social&color=white)](https://github.com/kubescape/kubescape/stargazers) | **[Kubescape (`kubescape/kubescape`)](https://github.com/kubescape/kubescape)** | CNCF incubating Kubernetes security platform using eBPF runtime sensor to verify which packages/files are actually loaded and reachable in production. | Go |
@@ -90,7 +90,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 | [![google/clusterfuzz](https://img.shields.io/github/stars/google/clusterfuzz?style=social&color=white)](https://github.com/google/clusterfuzz/stargazers) | **[OSS-Fuzz / ClusterFuzz (`google/clusterfuzz`)](https://github.com/google/clusterfuzz)** | Google's scalable continuous fuzzing infrastructure uncovering memory corruption and runtime logic bugs before release. | Python |
 | [![owasp-modsecurity/ModSecurity](https://img.shields.io/github/stars/owasp-modsecurity/ModSecurity?style=social&color=white)](https://github.com/owasp-modsecurity/ModSecurity/stargazers) | **[ModSecurity (`owasp-modsecurity/ModSecurity`)](https://github.com/owasp-modsecurity/ModSecurity)** | Industry-standard open-source WAF engine protecting running HTTP applications against OWASP Top 10 runtime exploits via Envoy, NGINX, and Apache. | C++ |
 
-> **Star counts** fetched via GitHub API (Dec 2026). Badges link to each project's stargazers page. Table sorted by ⭐ descending.
+> **Stars_Counts** fetched via GitHub API (Dec 2026). Badges link to each project's stargazers page. Table sorted by ⭐ descending.
 
 
 ### Additional Strong Open-Source Options
@@ -107,8 +107,8 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 2. Add your entry in the appropriate section (SaaS or Open-Source)
 3. Keep descriptions factual, concise, and link to official sources
 4. For SaaS: include pricing tier, free tier/trial details, and company valuation/revenue if available
-5. For OSS: ensure star badge uses `style=social&color=white` and links to stargazers
-6. Sort tables: SaaS by company size (desc), OSS by stars (desc)
+5. For OSS: ensure Stars_Badge uses `style=social&color=white` and links to stargazers
+6. Sort tables: SaaS by company size (desc), OSS by GitHub_Stars (desc)
 7. Open a Pull Request
 
 
