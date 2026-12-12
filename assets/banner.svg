@@ -1,0 +1,161 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <defs>
+    <!-- Gradient for background -->
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0d1117;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#161b22;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0d1117;stop-opacity:1" />
+    </linearGradient>
+    
+    <!-- Gradient for text -->
+    <linearGradient id="textGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#58a6ff;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#a371f7;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#f78166;stop-opacity:1" />
+    </linearGradient>
+    
+    <!-- Gradient for subtitle -->
+    <linearGradient id="subtitleGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#8b949e;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#6e7681;stop-opacity:1" />
+    </linearGradient>
+    
+    <!-- Animated gradient for moving orbs -->
+    <radialGradient id="orb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#58a6ff;stop-opacity:0.4" />
+      <stop offset="100%" style="stop-color:#58a6ff;stop-opacity:0" />
+    </radialGradient>
+    <radialGradient id="orb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#a371f7;stop-opacity:0.3" />
+      <stop offset="100%" style="stop-color:#a371f7;stop-opacity:0" />
+    </radialGradient>
+    <radialGradient id="orb3" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#f78166;stop-opacity:0.3" />
+      <stop offset="100%" style="stop-color:#f78166;stop-opacity:0" />
+    </radialGradient>
+    
+    <!-- Grid pattern -->
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(88,166,255,0.03)" stroke-width="1"/>
+    </pattern>
+    
+    <!-- Circuit pattern -->
+    <pattern id="circuit" width="80" height="80" patternUnits="userSpaceOnUse">
+      <path d="M 0 40 L 80 40 M 40 0 L 40 80" fill="none" stroke="rgba(163,113,247,0.02)" stroke-width="1"/>
+      <circle cx="40" cy="40" r="3" fill="rgba(163,113,247,0.05)"/>
+    </pattern>
+    
+    <!-- Glow filter for text -->
+    <filter id="textGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="1200" height="300" fill="url(#bgGradient)"/>
+  
+  <!-- Grid overlay -->
+  <rect width="1200" height="300" fill="url(#grid)"/>
+  
+  <!-- Circuit pattern overlay -->
+  <rect width="1200" height="300" fill="url(#circuit)"/>
+  
+  <!-- Animated floating orbs (dynamic background elements) -->
+  <!-- Orb 1 - Blue -->
+  <ellipse cx="150" cy="150" rx="200" ry="150" fill="url(#orb1)" opacity="0.6">
+    <animate attributeName="cx" values="150;300;150" dur="20s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1"/>
+    <animate attributeName="cy" values="150;80;150" dur="15s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1"/>
+    <animate attributeName="rx" values="200;250;200" dur="18s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1"/>
+    <animate attributeName="ry" values="150;180;150" dur="18s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1"/>
+  </ellipse>
+  
+  <!-- Orb 2 - Purple -->
+  <ellipse cx="900" cy="200" rx="180" ry="130" fill="url(#orb2)" opacity="0.5">
+    <animate attributeName="cx" values="900;750;900" dur="22s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1"/>
+    <animate attributeName="cy" values="200;280;200" dur="17s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1"/>
+    <animate attributeName="rx" values="180;220;180" dur="19s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1"/>
+    <animate attributeName="ry" values="130;160;130" dur="19s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1"/>
+  </ellipse>
+  
+  <!-- Orb 3 - Orange -->
+  <ellipse cx="600" cy="80" rx="220" ry="160" fill="url(#orb3)" opacity="0.4">
+    <animate attributeName="cx" values="600;700;600" dur="25s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1"/>
+    <animate attributeName="cy" values="80;150;80" dur="20s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1"/>
+    <animate attributeName="rx" values="220;280;220" dur="23s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1"/>
+    <animate attributeName="ry" values="160;200;160" dur="23s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1"/>
+  </ellipse>
+  
+  <!-- Animated particles flowing -->
+  <g opacity="0.3">
+    <circle r="2" fill="#58a6ff">
+      <animateMotion path="M 100,280 Q 300,100 500,250 Q 700,400 1100,100" dur="30s" repeatCount="indefinite" rotate="auto"/>
+    </circle>
+    <circle r="1.5" fill="#a371f7">
+      <animateMotion path="M 200,50 Q 400,200 600,80 Q 800,300 1000,200" dur="25s" repeatCount="indefinite" rotate="auto"/>
+    </circle>
+    <circle r="2" fill="#f78166">
+      <animateMotion path="M 50,150 Q 250,50 450,200 Q 650,80 950,250" dur="28s" repeatCount="indefinite" rotate="auto"/>
+    </circle>
+    <circle r="1.5" fill="#58a6ff">
+      <animateMotion path="M 800,280 Q 950,100 1100,250" dur="15s" repeatCount="indefinite" rotate="auto"/>
+    </circle>
+    <circle r="1" fill="#a371f7">
+      <animateMotion path="M 300,250 Q 500,100 700,200" dur="18s" repeatCount="indefinite" rotate="auto"/>
+    </circle>
+  </g>
+  
+  <!-- Animated scanning line effect -->
+  <line x1="0" y1="0" x2="1200" y2="0" stroke="rgba(88,166,255,0.1)" stroke-width="2">
+    <animate attributeName="y1" values="0;300;0" dur="8s" repeatCount="indefinite" calcMode="linear"/>
+    <animate attributeName="y2" values="0;300;0" dur="8s" repeatCount="indefinite" calcMode="linear"/>
+  </line>
+  
+  <!-- Foreground: Title and Subtitle (always on top) -->
+  <g filter="url(#textGlow)">
+    <!-- Main Title -->
+    <text x="600" y="135" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Consolas', monospace" font-size="48" font-weight="700" fill="url(#textGradient)" letter-spacing="1">
+      Awesome Runtime Code Security
+    </text>
+    
+    <!-- Subtitle -->
+    <text x="600" y="185" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Consolas', monospace" font-size="18" font-weight="400" fill="url(#subtitleGradient)" letter-spacing="0.5">
+      Curated SaaS &amp; Open-Source Runtime Application Security (RASP, IAST, SAST, DAST, eBPF)
+    </text>
+    
+    <!-- Decorative separator line -->
+    <line x1="400" y1="205" x2="800" y2="205" stroke="url(#textGradient)" stroke-width="2" opacity="0.6">
+      <animate attributeName="stroke-width" values="2;4;2" dur="3s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.6;1;0.6" dur="3s" repeatCount="indefinite"/>
+    </line>
+    
+    <!-- Tags/Badges row -->
+    <g font-family="'JetBrains Mono', 'Fira Code', 'Consolas', monospace" font-size="12" font-weight="500">
+      <text x="600" y="235" text-anchor="middle" fill="#58a6ff">RASP</text>
+      <text x="650" y="235" text-anchor="middle" fill="#8b949e">•</text>
+      <text x="670" y="235" text-anchor="middle" fill="#a371f7">IAST</text>
+      <text x="715" y="235" text-anchor="middle" fill="#8b949e">•</text>
+      <text x="735" y="235" text-anchor="middle" fill="#f78166">SAST</text>
+      <text x="780" y="235" text-anchor="middle" fill="#8b949e">•</text>
+      <text x="800" y="235" text-anchor="middle" fill="#3fb950">DAST</text>
+      <text x="845" y="235" text-anchor="middle" fill="#8b949e">•</text>
+      <text x="865" y="235" text-anchor="middle" fill="#d2a8ff">eBPF</text>
+    </g>
+  </g>
+  
+  <!-- Corner accent elements -->
+  <g opacity="0.4">
+    <path d="M 20,20 L 80,20 M 20,20 L 20,80" stroke="#58a6ff" stroke-width="2" fill="none"/>
+    <path d="M 1180,20 L 1120,20 M 1180,20 L 1180,80" stroke="#a371f7" stroke-width="2" fill="none"/>
+    <path d="M 20,280 L 80,280 M 20,280 L 20,220" stroke="#f78166" stroke-width="2" fill="none"/>
+    <path d="M 1180,280 L 1120,280 M 1180,280 L 1180,220" stroke="#3fb950" stroke-width="2" fill="none"/>
+  </g>
+  
+  <!-- Version/Date badge -->
+  <text x="1180" y="290" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', 'Consolas', monospace" font-size="10" fill="#6e7681">
+    Updated: December 2026
+  </text>
+</svg>
